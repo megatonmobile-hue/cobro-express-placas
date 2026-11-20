@@ -1,5 +1,5 @@
 {
-  "semana": 2,
+  "semana": "2 y 3",
   "formato": "1080x1920",
   "placas": [
     {
@@ -64,6 +64,138 @@
       "titulo": "¿Qué suena en tu kiosco?",
       "archivo": "2026-11-22_dom_s30_que-suena-en-tu-kiosco.png",
       "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-22_dom_s30_que-suena-en-tu-kiosco.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s31",
+      "fecha": "2026-11-23",
+      "dia": "Lun",
+      "titulo": "feriado",
+      "archivo": "2026-11-23_lun_s31_feriado.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-23_lun_s31_feriado.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s32",
+      "fecha": "2026-11-23",
+      "dia": "Lun",
+      "titulo": "busca tu punto",
+      "archivo": "2026-11-23_lun_s32_busca-tu-punto.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-23_lun_s32_busca-tu-punto.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s33",
+      "fecha": "2026-11-24",
+      "dia": "Mar",
+      "titulo": "bf faltan 3",
+      "archivo": "2026-11-24_mar_s33_bf-faltan-3.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-24_mar_s33_bf-faltan-3.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s34",
+      "fecha": "2026-11-24",
+      "dia": "Mar",
+      "titulo": "credito despues del cierre",
+      "archivo": "2026-11-24_mar_s34_credito-despues-del-cierre.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-24_mar_s34_credito-despues-del-cierre.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s35",
+      "fecha": "2026-11-25",
+      "dia": "Mie",
+      "titulo": "bf faltan 2",
+      "archivo": "2026-11-25_mie_s35_bf-faltan-2.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-25_mie_s35_bf-faltan-2.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s36",
+      "fecha": "2026-11-25",
+      "dia": "Mie",
+      "titulo": "hay uno cerca",
+      "archivo": "2026-11-25_mie_s36_hay-uno-cerca.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-25_mie_s36_hay-uno-cerca.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s37",
+      "fecha": "2026-11-26",
+      "dia": "Jue",
+      "titulo": "bf es manana",
+      "archivo": "2026-11-26_jue_s37_bf-es-manana.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-26_jue_s37_bf-es-manana.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s38",
+      "fecha": "2026-11-27",
+      "dia": "Vie",
+      "titulo": "bf hoy",
+      "archivo": "2026-11-27_vie_s38_bf-hoy.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-27_vie_s38_bf-hoy.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s39",
+      "fecha": "2026-11-27",
+      "dia": "Vie",
+      "titulo": "sumate",
+      "archivo": "2026-11-27_vie_s39_sumate.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-27_vie_s39_sumate.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s40",
+      "fecha": "2026-11-29",
+      "dia": "Dom",
+      "titulo": "fecha de cierre",
+      "archivo": "2026-11-29_dom_s40_fecha-de-cierre.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-29_dom_s40_fecha-de-cierre.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s41",
+      "fecha": "2026-11-29",
+      "dia": "Dom",
+      "titulo": "semana que viene",
+      "archivo": "2026-11-29_dom_s41_semana-que-viene.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-29_dom_s41_semana-que-viene.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s42",
+      "fecha": "2026-11-30",
+      "dia": "Lun",
+      "titulo": "dia del mate",
+      "archivo": "2026-11-30_lun_s42_dia-del-mate.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-30_lun_s42_dia-del-mate.png",
       "tipo": "historia",
       "sticker": "ninguno",
       "estado": "pendiente"

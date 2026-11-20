@@ -119,6 +119,78 @@
         }
       ],
       "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-11-27",
+      "dia": "vie",
+      "tema": "black-friday-kiosqueros",
+      "titulo": "Viernes 27: Black Friday para kiosqueros",
+      "formato": "1080x1350",
+      "placas": [
+        {
+          "orden": 1,
+          "de": 5,
+          "archivo": "2026-11-27_vie_black-friday-kiosqueros_1-de-5.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-27_vie_black-friday-kiosqueros_1-de-5.png"
+        },
+        {
+          "orden": 2,
+          "de": 5,
+          "archivo": "2026-11-27_vie_black-friday-kiosqueros_2-de-5.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-27_vie_black-friday-kiosqueros_2-de-5.png"
+        },
+        {
+          "orden": 3,
+          "de": 5,
+          "archivo": "2026-11-27_vie_black-friday-kiosqueros_3-de-5.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-27_vie_black-friday-kiosqueros_3-de-5.png"
+        },
+        {
+          "orden": 4,
+          "de": 5,
+          "archivo": "2026-11-27_vie_black-friday-kiosqueros_4-de-5.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-27_vie_black-friday-kiosqueros_4-de-5.png"
+        },
+        {
+          "orden": 5,
+          "de": 5,
+          "archivo": "2026-11-27_vie_black-friday-kiosqueros_5-de-5.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-27_vie_black-friday-kiosqueros_5-de-5.png"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-11-28",
+      "dia": "sab",
+      "tema": "barrios-pedidos",
+      "titulo": "Sábado 28: barrios pedidos",
+      "formato": "1080x1350",
+      "placas": [
+        {
+          "orden": 1,
+          "de": 4,
+          "archivo": "2026-11-28_sab_barrios-pedidos_1-de-4.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-28_sab_barrios-pedidos_1-de-4.png"
+        },
+        {
+          "orden": 2,
+          "de": 4,
+          "archivo": "2026-11-28_sab_barrios-pedidos_2-de-4.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-28_sab_barrios-pedidos_2-de-4.png"
+        },
+        {
+          "orden": 3,
+          "de": 4,
+          "archivo": "2026-11-28_sab_barrios-pedidos_3-de-4.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-28_sab_barrios-pedidos_3-de-4.png"
+        },
+        {
+          "orden": 4,
+          "de": 4,
+          "archivo": "2026-11-28_sab_barrios-pedidos_4-de-4.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-28_sab_barrios-pedidos_4-de-4.png"
+        }
+      ]
     }
   ]
 }
