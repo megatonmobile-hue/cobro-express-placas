@@ -1,0 +1,72 @@
+{
+  "semana": 2,
+  "formato": "1080x1920",
+  "placas": [
+    {
+      "id": "s25",
+      "fecha": "2026-11-20",
+      "dia": "Vie",
+      "titulo": "POV kiosquero",
+      "archivo": "2026-11-20_vie_s25_pov-kiosquero.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-20_vie_s25_pov-kiosquero.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s26",
+      "fecha": "2026-11-20",
+      "dia": "Vie",
+      "titulo": "Día de la Soberanía",
+      "archivo": "2026-11-20_vie_s26_dia-soberania.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-20_vie_s26_dia-soberania.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "publicada (prueba)"
+    },
+    {
+      "id": "s27",
+      "fecha": "2026-11-20",
+      "dia": "Vie",
+      "titulo": "Vence el monotributo",
+      "archivo": "2026-11-20_vie_s27_vence-monotributo.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-20_vie_s27_vence-monotributo.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s28",
+      "fecha": "2026-11-21",
+      "dia": "Sáb",
+      "titulo": "Ma, ya te mandé la plata",
+      "archivo": "2026-11-21_sab_s28_ma-ya-te-mande-la-plata.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-21_sab_s28_ma-ya-te-mande-la-plata.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s29",
+      "fecha": "2026-11-21",
+      "dia": "Sáb",
+      "titulo": "¿Qué te falta tener cerca?",
+      "archivo": "2026-11-21_sab_s29_que-te-falta-cerca.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-21_sab_s29_que-te-falta-cerca.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s30",
+      "fecha": "2026-11-22",
+      "dia": "Dom",
+      "titulo": "¿Qué suena en tu kiosco?",
+      "archivo": "2026-11-22_dom_s30_que-suena-en-tu-kiosco.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-22_dom_s30_que-suena-en-tu-kiosco.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    }
+  ]
+}
