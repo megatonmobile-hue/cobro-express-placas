@@ -191,6 +191,78 @@
           "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-28_sab_barrios-pedidos_4-de-4.png"
         }
       ]
+    },
+    {
+      "fecha": "2026-12-02",
+      "dia": "mie",
+      "tema": "3-dudas-kiosquero",
+      "titulo": "Miércoles 2: 3 dudas de todo kiosquero",
+      "formato": "1080x1350",
+      "placas": [
+        {
+          "orden": 1,
+          "de": 5,
+          "archivo": "2026-12-02_mie_3-dudas-kiosquero_1-de-5.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-02_mie_3-dudas-kiosquero_1-de-5.png"
+        },
+        {
+          "orden": 2,
+          "de": 5,
+          "archivo": "2026-12-02_mie_3-dudas-kiosquero_2-de-5.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-02_mie_3-dudas-kiosquero_2-de-5.png"
+        },
+        {
+          "orden": 3,
+          "de": 5,
+          "archivo": "2026-12-02_mie_3-dudas-kiosquero_3-de-5.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-02_mie_3-dudas-kiosquero_3-de-5.png"
+        },
+        {
+          "orden": 4,
+          "de": 5,
+          "archivo": "2026-12-02_mie_3-dudas-kiosquero_4-de-5.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-02_mie_3-dudas-kiosquero_4-de-5.png"
+        },
+        {
+          "orden": 5,
+          "de": 5,
+          "archivo": "2026-12-02_mie_3-dudas-kiosquero_5-de-5.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-02_mie_3-dudas-kiosquero_5-de-5.png"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-05",
+      "dia": "sab",
+      "tema": "remesas-exterior",
+      "titulo": "Sábado 5: remesas al exterior",
+      "formato": "1080x1350",
+      "placas": [
+        {
+          "orden": 1,
+          "de": 4,
+          "archivo": "2026-12-05_sab_remesas-exterior_1-de-4.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-05_sab_remesas-exterior_1-de-4.png"
+        },
+        {
+          "orden": 2,
+          "de": 4,
+          "archivo": "2026-12-05_sab_remesas-exterior_2-de-4.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-05_sab_remesas-exterior_2-de-4.png"
+        },
+        {
+          "orden": 3,
+          "de": 4,
+          "archivo": "2026-12-05_sab_remesas-exterior_3-de-4.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-05_sab_remesas-exterior_3-de-4.png"
+        },
+        {
+          "orden": 4,
+          "de": 4,
+          "archivo": "2026-12-05_sab_remesas-exterior_4-de-4.png",
+          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-05_sab_remesas-exterior_4-de-4.png"
+        }
+      ]
     }
   ]
 }

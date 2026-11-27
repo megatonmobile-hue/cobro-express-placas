@@ -199,6 +199,72 @@
       "tipo": "historia",
       "sticker": "ninguno",
       "estado": "pendiente"
+    },
+    {
+      "id": "s43",
+      "fecha": "2026-11-27",
+      "dia": "Vie",
+      "titulo": "billeteras",
+      "archivo": "2026-11-27_vie_s43_billeteras.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-11-27_vie_s43_billeteras.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s44",
+      "fecha": "2026-12-01",
+      "dia": "Mar",
+      "titulo": "resumen",
+      "archivo": "2026-12-01_mar_s44_resumen.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-12-01_mar_s44_resumen.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s45",
+      "fecha": "2026-12-01",
+      "dia": "Mar",
+      "titulo": "checklist diciembre",
+      "archivo": "2026-12-01_mar_s45_checklist-diciembre.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-12-01_mar_s45_checklist-diciembre.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s46",
+      "fecha": "2026-12-03",
+      "dia": "Jue",
+      "titulo": "aseguradora",
+      "archivo": "2026-12-03_jue_s46_aseguradora.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-12-03_jue_s46_aseguradora.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s47",
+      "fecha": "2026-12-04",
+      "dia": "Vie",
+      "titulo": "recarga",
+      "archivo": "2026-12-04_vie_s47_recarga.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-12-04_vie_s47_recarga.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "s48",
+      "fecha": "2026-12-06",
+      "dia": "Dom",
+      "titulo": "finde xl",
+      "archivo": "2026-12-06_dom_s48_finde-xl.png",
+      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/historias/2026-12-06_dom_s48_finde-xl.png",
+      "tipo": "historia",
+      "sticker": "ninguno",
+      "estado": "pendiente"
     }
   ]
 }
