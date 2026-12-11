@@ -1,268 +1,448 @@
 {
-  "carruseles": [
+ "carruseles": [
+  {
+   "fecha": "2026-11-16",
+   "dia": "lun",
+   "tema": "monotributo",
+   "titulo": "Lunes 16: vence el monotributo",
+   "formato": "1080x1350",
+   "placas": [
     {
-      "fecha": "2026-11-16",
-      "dia": "lun",
-      "tema": "monotributo",
-      "titulo": "Lunes 16: vence el monotributo",
-      "formato": "1080x1350",
-      "placas": [
-        {
-          "orden": 1,
-          "de": 5,
-          "archivo": "2026-11-16_lun_monotributo_1-de-5.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-16_lun_monotributo_1-de-5.png"
-        },
-        {
-          "orden": 2,
-          "de": 5,
-          "archivo": "2026-11-16_lun_monotributo_2-de-5.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-16_lun_monotributo_2-de-5.png"
-        },
-        {
-          "orden": 3,
-          "de": 5,
-          "archivo": "2026-11-16_lun_monotributo_3-de-5.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-16_lun_monotributo_3-de-5.png"
-        },
-        {
-          "orden": 4,
-          "de": 5,
-          "archivo": "2026-11-16_lun_monotributo_4-de-5.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-16_lun_monotributo_4-de-5.png"
-        },
-        {
-          "orden": 5,
-          "de": 5,
-          "archivo": "2026-11-16_lun_monotributo_5-de-5.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-16_lun_monotributo_5-de-5.png"
-        }
-      ],
-      "estado": "pendiente"
+     "orden": 1,
+     "de": 5,
+     "archivo": "2026-11-16_lun_monotributo_1-de-5.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-16_lun_monotributo_1-de-5.png"
     },
     {
-      "fecha": "2026-11-18",
-      "dia": "mie",
-      "tema": "costo-cero",
-      "titulo": "Miércoles 18: 0 inversión, 0 canon",
-      "formato": "1080x1350",
-      "placas": [
-        {
-          "orden": 1,
-          "de": 6,
-          "archivo": "2026-11-18_mie_costo-cero_1-de-6.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-18_mie_costo-cero_1-de-6.png"
-        },
-        {
-          "orden": 2,
-          "de": 6,
-          "archivo": "2026-11-18_mie_costo-cero_2-de-6.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-18_mie_costo-cero_2-de-6.png"
-        },
-        {
-          "orden": 3,
-          "de": 6,
-          "archivo": "2026-11-18_mie_costo-cero_3-de-6.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-18_mie_costo-cero_3-de-6.png"
-        },
-        {
-          "orden": 4,
-          "de": 6,
-          "archivo": "2026-11-18_mie_costo-cero_4-de-6.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-18_mie_costo-cero_4-de-6.png"
-        },
-        {
-          "orden": 5,
-          "de": 6,
-          "archivo": "2026-11-18_mie_costo-cero_5-de-6.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-18_mie_costo-cero_5-de-6.png"
-        },
-        {
-          "orden": 6,
-          "de": 6,
-          "archivo": "2026-11-18_mie_costo-cero_6-de-6.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-18_mie_costo-cero_6-de-6.png"
-        }
-      ],
-      "estado": "pendiente"
+     "orden": 2,
+     "de": 5,
+     "archivo": "2026-11-16_lun_monotributo_2-de-5.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-16_lun_monotributo_2-de-5.png"
     },
     {
-      "fecha": "2026-11-21",
-      "dia": "sab",
-      "tema": "remesas",
-      "titulo": "Sábado 21: remesas a todo el mundo",
-      "formato": "1080x1350",
-      "placas": [
-        {
-          "orden": 1,
-          "de": 4,
-          "archivo": "2026-11-21_sab_remesas_1-de-4.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-21_sab_remesas_1-de-4.png"
-        },
-        {
-          "orden": 2,
-          "de": 4,
-          "archivo": "2026-11-21_sab_remesas_2-de-4.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-21_sab_remesas_2-de-4.png"
-        },
-        {
-          "orden": 3,
-          "de": 4,
-          "archivo": "2026-11-21_sab_remesas_3-de-4.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-21_sab_remesas_3-de-4.png"
-        },
-        {
-          "orden": 4,
-          "de": 4,
-          "archivo": "2026-11-21_sab_remesas_4-de-4.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-21_sab_remesas_4-de-4.png"
-        }
-      ],
-      "estado": "pendiente"
+     "orden": 3,
+     "de": 5,
+     "archivo": "2026-11-16_lun_monotributo_3-de-5.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-16_lun_monotributo_3-de-5.png"
     },
     {
-      "fecha": "2026-11-27",
-      "dia": "vie",
-      "tema": "black-friday-kiosqueros",
-      "titulo": "Viernes 27: Black Friday para kiosqueros",
-      "formato": "1080x1350",
-      "placas": [
-        {
-          "orden": 1,
-          "de": 5,
-          "archivo": "2026-11-27_vie_black-friday-kiosqueros_1-de-5.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-27_vie_black-friday-kiosqueros_1-de-5.png"
-        },
-        {
-          "orden": 2,
-          "de": 5,
-          "archivo": "2026-11-27_vie_black-friday-kiosqueros_2-de-5.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-27_vie_black-friday-kiosqueros_2-de-5.png"
-        },
-        {
-          "orden": 3,
-          "de": 5,
-          "archivo": "2026-11-27_vie_black-friday-kiosqueros_3-de-5.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-27_vie_black-friday-kiosqueros_3-de-5.png"
-        },
-        {
-          "orden": 4,
-          "de": 5,
-          "archivo": "2026-11-27_vie_black-friday-kiosqueros_4-de-5.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-27_vie_black-friday-kiosqueros_4-de-5.png"
-        },
-        {
-          "orden": 5,
-          "de": 5,
-          "archivo": "2026-11-27_vie_black-friday-kiosqueros_5-de-5.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-27_vie_black-friday-kiosqueros_5-de-5.png"
-        }
-      ]
+     "orden": 4,
+     "de": 5,
+     "archivo": "2026-11-16_lun_monotributo_4-de-5.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-16_lun_monotributo_4-de-5.png"
     },
     {
-      "fecha": "2026-11-28",
-      "dia": "sab",
-      "tema": "barrios-pedidos",
-      "titulo": "Sábado 28: barrios pedidos",
-      "formato": "1080x1350",
-      "placas": [
-        {
-          "orden": 1,
-          "de": 4,
-          "archivo": "2026-11-28_sab_barrios-pedidos_1-de-4.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-28_sab_barrios-pedidos_1-de-4.png"
-        },
-        {
-          "orden": 2,
-          "de": 4,
-          "archivo": "2026-11-28_sab_barrios-pedidos_2-de-4.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-28_sab_barrios-pedidos_2-de-4.png"
-        },
-        {
-          "orden": 3,
-          "de": 4,
-          "archivo": "2026-11-28_sab_barrios-pedidos_3-de-4.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-28_sab_barrios-pedidos_3-de-4.png"
-        },
-        {
-          "orden": 4,
-          "de": 4,
-          "archivo": "2026-11-28_sab_barrios-pedidos_4-de-4.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-28_sab_barrios-pedidos_4-de-4.png"
-        }
-      ]
-    },
-    {
-      "fecha": "2026-12-02",
-      "dia": "mie",
-      "tema": "3-dudas-kiosquero",
-      "titulo": "Miércoles 2: 3 dudas de todo kiosquero",
-      "formato": "1080x1350",
-      "placas": [
-        {
-          "orden": 1,
-          "de": 5,
-          "archivo": "2026-12-02_mie_3-dudas-kiosquero_1-de-5.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-02_mie_3-dudas-kiosquero_1-de-5.png"
-        },
-        {
-          "orden": 2,
-          "de": 5,
-          "archivo": "2026-12-02_mie_3-dudas-kiosquero_2-de-5.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-02_mie_3-dudas-kiosquero_2-de-5.png"
-        },
-        {
-          "orden": 3,
-          "de": 5,
-          "archivo": "2026-12-02_mie_3-dudas-kiosquero_3-de-5.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-02_mie_3-dudas-kiosquero_3-de-5.png"
-        },
-        {
-          "orden": 4,
-          "de": 5,
-          "archivo": "2026-12-02_mie_3-dudas-kiosquero_4-de-5.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-02_mie_3-dudas-kiosquero_4-de-5.png"
-        },
-        {
-          "orden": 5,
-          "de": 5,
-          "archivo": "2026-12-02_mie_3-dudas-kiosquero_5-de-5.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-02_mie_3-dudas-kiosquero_5-de-5.png"
-        }
-      ]
-    },
-    {
-      "fecha": "2026-12-05",
-      "dia": "sab",
-      "tema": "remesas-exterior",
-      "titulo": "Sábado 5: remesas al exterior",
-      "formato": "1080x1350",
-      "placas": [
-        {
-          "orden": 1,
-          "de": 4,
-          "archivo": "2026-12-05_sab_remesas-exterior_1-de-4.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-05_sab_remesas-exterior_1-de-4.png"
-        },
-        {
-          "orden": 2,
-          "de": 4,
-          "archivo": "2026-12-05_sab_remesas-exterior_2-de-4.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-05_sab_remesas-exterior_2-de-4.png"
-        },
-        {
-          "orden": 3,
-          "de": 4,
-          "archivo": "2026-12-05_sab_remesas-exterior_3-de-4.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-05_sab_remesas-exterior_3-de-4.png"
-        },
-        {
-          "orden": 4,
-          "de": 4,
-          "archivo": "2026-12-05_sab_remesas-exterior_4-de-4.png",
-          "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-05_sab_remesas-exterior_4-de-4.png"
-        }
-      ]
+     "orden": 5,
+     "de": 5,
+     "archivo": "2026-11-16_lun_monotributo_5-de-5.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-16_lun_monotributo_5-de-5.png"
     }
-  ]
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-18",
+   "dia": "mie",
+   "tema": "costo-cero",
+   "titulo": "Miércoles 18: 0 inversión, 0 canon",
+   "formato": "1080x1350",
+   "placas": [
+    {
+     "orden": 1,
+     "de": 6,
+     "archivo": "2026-11-18_mie_costo-cero_1-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-18_mie_costo-cero_1-de-6.png"
+    },
+    {
+     "orden": 2,
+     "de": 6,
+     "archivo": "2026-11-18_mie_costo-cero_2-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-18_mie_costo-cero_2-de-6.png"
+    },
+    {
+     "orden": 3,
+     "de": 6,
+     "archivo": "2026-11-18_mie_costo-cero_3-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-18_mie_costo-cero_3-de-6.png"
+    },
+    {
+     "orden": 4,
+     "de": 6,
+     "archivo": "2026-11-18_mie_costo-cero_4-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-18_mie_costo-cero_4-de-6.png"
+    },
+    {
+     "orden": 5,
+     "de": 6,
+     "archivo": "2026-11-18_mie_costo-cero_5-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-18_mie_costo-cero_5-de-6.png"
+    },
+    {
+     "orden": 6,
+     "de": 6,
+     "archivo": "2026-11-18_mie_costo-cero_6-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-18_mie_costo-cero_6-de-6.png"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-21",
+   "dia": "sab",
+   "tema": "remesas",
+   "titulo": "Sábado 21: remesas a todo el mundo",
+   "formato": "1080x1350",
+   "placas": [
+    {
+     "orden": 1,
+     "de": 4,
+     "archivo": "2026-11-21_sab_remesas_1-de-4.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-21_sab_remesas_1-de-4.png"
+    },
+    {
+     "orden": 2,
+     "de": 4,
+     "archivo": "2026-11-21_sab_remesas_2-de-4.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-21_sab_remesas_2-de-4.png"
+    },
+    {
+     "orden": 3,
+     "de": 4,
+     "archivo": "2026-11-21_sab_remesas_3-de-4.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-21_sab_remesas_3-de-4.png"
+    },
+    {
+     "orden": 4,
+     "de": 4,
+     "archivo": "2026-11-21_sab_remesas_4-de-4.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-21_sab_remesas_4-de-4.png"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-27",
+   "dia": "vie",
+   "tema": "black-friday-kiosqueros",
+   "titulo": "Viernes 27: Black Friday para kiosqueros",
+   "formato": "1080x1350",
+   "placas": [
+    {
+     "orden": 1,
+     "de": 5,
+     "archivo": "2026-11-27_vie_black-friday-kiosqueros_1-de-5.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-27_vie_black-friday-kiosqueros_1-de-5.png"
+    },
+    {
+     "orden": 2,
+     "de": 5,
+     "archivo": "2026-11-27_vie_black-friday-kiosqueros_2-de-5.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-27_vie_black-friday-kiosqueros_2-de-5.png"
+    },
+    {
+     "orden": 3,
+     "de": 5,
+     "archivo": "2026-11-27_vie_black-friday-kiosqueros_3-de-5.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-27_vie_black-friday-kiosqueros_3-de-5.png"
+    },
+    {
+     "orden": 4,
+     "de": 5,
+     "archivo": "2026-11-27_vie_black-friday-kiosqueros_4-de-5.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-27_vie_black-friday-kiosqueros_4-de-5.png"
+    },
+    {
+     "orden": 5,
+     "de": 5,
+     "archivo": "2026-11-27_vie_black-friday-kiosqueros_5-de-5.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-27_vie_black-friday-kiosqueros_5-de-5.png"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-11-28",
+   "dia": "sab",
+   "tema": "barrios-pedidos",
+   "titulo": "Sábado 28: barrios pedidos",
+   "formato": "1080x1350",
+   "placas": [
+    {
+     "orden": 1,
+     "de": 4,
+     "archivo": "2026-11-28_sab_barrios-pedidos_1-de-4.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-28_sab_barrios-pedidos_1-de-4.png"
+    },
+    {
+     "orden": 2,
+     "de": 4,
+     "archivo": "2026-11-28_sab_barrios-pedidos_2-de-4.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-28_sab_barrios-pedidos_2-de-4.png"
+    },
+    {
+     "orden": 3,
+     "de": 4,
+     "archivo": "2026-11-28_sab_barrios-pedidos_3-de-4.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-28_sab_barrios-pedidos_3-de-4.png"
+    },
+    {
+     "orden": 4,
+     "de": 4,
+     "archivo": "2026-11-28_sab_barrios-pedidos_4-de-4.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-11-28_sab_barrios-pedidos_4-de-4.png"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "dia": "mie",
+   "tema": "3-dudas-kiosquero",
+   "titulo": "Miércoles 2: 3 dudas de todo kiosquero",
+   "formato": "1080x1350",
+   "placas": [
+    {
+     "orden": 1,
+     "de": 5,
+     "archivo": "2026-12-02_mie_3-dudas-kiosquero_1-de-5.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-02_mie_3-dudas-kiosquero_1-de-5.png"
+    },
+    {
+     "orden": 2,
+     "de": 5,
+     "archivo": "2026-12-02_mie_3-dudas-kiosquero_2-de-5.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-02_mie_3-dudas-kiosquero_2-de-5.png"
+    },
+    {
+     "orden": 3,
+     "de": 5,
+     "archivo": "2026-12-02_mie_3-dudas-kiosquero_3-de-5.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-02_mie_3-dudas-kiosquero_3-de-5.png"
+    },
+    {
+     "orden": 4,
+     "de": 5,
+     "archivo": "2026-12-02_mie_3-dudas-kiosquero_4-de-5.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-02_mie_3-dudas-kiosquero_4-de-5.png"
+    },
+    {
+     "orden": 5,
+     "de": 5,
+     "archivo": "2026-12-02_mie_3-dudas-kiosquero_5-de-5.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-02_mie_3-dudas-kiosquero_5-de-5.png"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-05",
+   "dia": "sab",
+   "tema": "remesas-exterior",
+   "titulo": "Sábado 5: remesas al exterior",
+   "formato": "1080x1350",
+   "placas": [
+    {
+     "orden": 1,
+     "de": 4,
+     "archivo": "2026-12-05_sab_remesas-exterior_1-de-4.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-05_sab_remesas-exterior_1-de-4.png"
+    },
+    {
+     "orden": 2,
+     "de": 4,
+     "archivo": "2026-12-05_sab_remesas-exterior_2-de-4.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-05_sab_remesas-exterior_2-de-4.png"
+    },
+    {
+     "orden": 3,
+     "de": 4,
+     "archivo": "2026-12-05_sab_remesas-exterior_3-de-4.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-05_sab_remesas-exterior_3-de-4.png"
+    },
+    {
+     "orden": 4,
+     "de": 4,
+     "archivo": "2026-12-05_sab_remesas-exterior_4-de-4.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-05_sab_remesas-exterior_4-de-4.png"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-12",
+   "dia": "sab",
+   "tema": "verdadero-o-falso",
+   "titulo": "Sábado 12: ¿esto se paga acá?",
+   "formato": "1080x1350",
+   "placas": [
+    {
+     "orden": 1,
+     "de": 6,
+     "archivo": "2026-12-12_sab_verdadero-o-falso_1-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-12_sab_verdadero-o-falso_1-de-6.png"
+    },
+    {
+     "orden": 2,
+     "de": 6,
+     "archivo": "2026-12-12_sab_verdadero-o-falso_2-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-12_sab_verdadero-o-falso_2-de-6.png"
+    },
+    {
+     "orden": 3,
+     "de": 6,
+     "archivo": "2026-12-12_sab_verdadero-o-falso_3-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-12_sab_verdadero-o-falso_3-de-6.png"
+    },
+    {
+     "orden": 4,
+     "de": 6,
+     "archivo": "2026-12-12_sab_verdadero-o-falso_4-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-12_sab_verdadero-o-falso_4-de-6.png"
+    },
+    {
+     "orden": 5,
+     "de": 6,
+     "archivo": "2026-12-12_sab_verdadero-o-falso_5-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-12_sab_verdadero-o-falso_5-de-6.png"
+    },
+    {
+     "orden": 6,
+     "de": 6,
+     "archivo": "2026-12-12_sab_verdadero-o-falso_6-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-12_sab_verdadero-o-falso_6-de-6.png"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-19",
+   "dia": "sab",
+   "tema": "cerra-el-ano",
+   "titulo": "Sábado 19: cerrá el año sin pendientes",
+   "formato": "1080x1350",
+   "placas": [
+    {
+     "orden": 1,
+     "de": 6,
+     "archivo": "2026-12-19_sab_cerra-el-ano_1-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-19_sab_cerra-el-ano_1-de-6.png"
+    },
+    {
+     "orden": 2,
+     "de": 6,
+     "archivo": "2026-12-19_sab_cerra-el-ano_2-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-19_sab_cerra-el-ano_2-de-6.png"
+    },
+    {
+     "orden": 3,
+     "de": 6,
+     "archivo": "2026-12-19_sab_cerra-el-ano_3-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-19_sab_cerra-el-ano_3-de-6.png"
+    },
+    {
+     "orden": 4,
+     "de": 6,
+     "archivo": "2026-12-19_sab_cerra-el-ano_4-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-19_sab_cerra-el-ano_4-de-6.png"
+    },
+    {
+     "orden": 5,
+     "de": 6,
+     "archivo": "2026-12-19_sab_cerra-el-ano_5-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-19_sab_cerra-el-ano_5-de-6.png"
+    },
+    {
+     "orden": 6,
+     "de": 6,
+     "archivo": "2026-12-19_sab_cerra-el-ano_6-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-19_sab_cerra-el-ano_6-de-6.png"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "dia": "lun",
+   "tema": "semana-corta",
+   "titulo": "Lunes 21: semana corta",
+   "formato": "1080x1350",
+   "placas": [
+    {
+     "orden": 1,
+     "de": 6,
+     "archivo": "2026-12-21_lun_semana-corta_1-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-21_lun_semana-corta_1-de-6.png"
+    },
+    {
+     "orden": 2,
+     "de": 6,
+     "archivo": "2026-12-21_lun_semana-corta_2-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-21_lun_semana-corta_2-de-6.png"
+    },
+    {
+     "orden": 3,
+     "de": 6,
+     "archivo": "2026-12-21_lun_semana-corta_3-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-21_lun_semana-corta_3-de-6.png"
+    },
+    {
+     "orden": 4,
+     "de": 6,
+     "archivo": "2026-12-21_lun_semana-corta_4-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-21_lun_semana-corta_4-de-6.png"
+    },
+    {
+     "orden": 5,
+     "de": 6,
+     "archivo": "2026-12-21_lun_semana-corta_5-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-21_lun_semana-corta_5-de-6.png"
+    },
+    {
+     "orden": 6,
+     "de": 6,
+     "archivo": "2026-12-21_lun_semana-corta_6-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-21_lun_semana-corta_6-de-6.png"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-30",
+   "dia": "mie",
+   "tema": "proposito-2027",
+   "titulo": "Miércoles 30: propósito 2027",
+   "formato": "1080x1350",
+   "placas": [
+    {
+     "orden": 1,
+     "de": 6,
+     "archivo": "2026-12-30_mie_proposito-2027_1-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-30_mie_proposito-2027_1-de-6.png"
+    },
+    {
+     "orden": 2,
+     "de": 6,
+     "archivo": "2026-12-30_mie_proposito-2027_2-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-30_mie_proposito-2027_2-de-6.png"
+    },
+    {
+     "orden": 3,
+     "de": 6,
+     "archivo": "2026-12-30_mie_proposito-2027_3-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-30_mie_proposito-2027_3-de-6.png"
+    },
+    {
+     "orden": 4,
+     "de": 6,
+     "archivo": "2026-12-30_mie_proposito-2027_4-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-30_mie_proposito-2027_4-de-6.png"
+    },
+    {
+     "orden": 5,
+     "de": 6,
+     "archivo": "2026-12-30_mie_proposito-2027_5-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-30_mie_proposito-2027_5-de-6.png"
+    },
+    {
+     "orden": 6,
+     "de": 6,
+     "archivo": "2026-12-30_mie_proposito-2027_6-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-30_mie_proposito-2027_6-de-6.png"
+    }
+   ]
+  }
+ ]
 }
