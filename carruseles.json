@@ -443,6 +443,51 @@
      "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2026-12-30_mie_proposito-2027_6-de-6.png"
     }
    ]
+  },
+  {
+   "fecha": "2027-01-03",
+   "dia": "dom",
+   "tema": "enero-esto-vence",
+   "titulo": "Domingo 3: enero, esto vence",
+   "formato": "1080x1350",
+   "placas": [
+    {
+     "orden": 1,
+     "de": 6,
+     "archivo": "2027-01-03_dom_enero-esto-vence_1-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2027-01-03_dom_enero-esto-vence_1-de-6.png"
+    },
+    {
+     "orden": 2,
+     "de": 6,
+     "archivo": "2027-01-03_dom_enero-esto-vence_2-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2027-01-03_dom_enero-esto-vence_2-de-6.png"
+    },
+    {
+     "orden": 3,
+     "de": 6,
+     "archivo": "2027-01-03_dom_enero-esto-vence_3-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2027-01-03_dom_enero-esto-vence_3-de-6.png"
+    },
+    {
+     "orden": 4,
+     "de": 6,
+     "archivo": "2027-01-03_dom_enero-esto-vence_4-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2027-01-03_dom_enero-esto-vence_4-de-6.png"
+    },
+    {
+     "orden": 5,
+     "de": 6,
+     "archivo": "2027-01-03_dom_enero-esto-vence_5-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2027-01-03_dom_enero-esto-vence_5-de-6.png"
+    },
+    {
+     "orden": 6,
+     "de": 6,
+     "archivo": "2027-01-03_dom_enero-esto-vence_6-de-6.png",
+     "url": "https://raw.githubusercontent.com/megatonmobile-hue/cobro-express-placas/main/Carrusel/2027-01-03_dom_enero-esto-vence_6-de-6.png"
+    }
+   ]
   }
  ]
 }
